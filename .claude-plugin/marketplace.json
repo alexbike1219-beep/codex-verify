@@ -1,0 +1,14 @@
+{
+  "name": "codex-verify",
+  "owner": {
+    "name": "alexbike1219"
+  },
+  "description": "Claude Code 輸入框上方的 Codex 按鈕：審查、完整審查、諮詢、幫忙",
+  "plugins": [
+    {
+      "name": "verify",
+      "source": "./",
+      "description": "Codex 按鈕：檢查有沒有安裝（沒裝就一步步帶你裝）；裝好後可叫 Codex 審查本地檔案（不需要 git）或幫忙改，背景執行，可終止、繼續、補充；做完在面板看完整結果"
+    }
+  ]
+}
